@@ -76,7 +76,7 @@ An interactive, single-page web application built with **HTML/CSS/JavaScript** a
 
 ## Deploying to GitHub Pages
 
-The included GitHub Actions workflow deploys the static site whenever code is pushed to `main` (or when manually run from the Actions tab). In the repository's **Settings → Pages**, set the build and deployment source to **GitHub Actions**. The first workflow run publishes the site at `https://<owner>.github.io/<repository>/`.
+The included GitHub Actions workflow deploys the static site whenever code is pushed to `main` (or when manually run from the Actions tab). In the repository's **Settings → Pages**, set the build and deployment source to **GitHub Actions**. The first workflow run publishes the site at `https://<owner>.github.io/<repository>/`. If the first run fails because Pages is not enabled yet, save this setting and rerun the workflow from the Actions tab.
 
 The deployed simulator does not require Python or a separate backend. All algorithm calculations and workload generation run in the browser.
 
